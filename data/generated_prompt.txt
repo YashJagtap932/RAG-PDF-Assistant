@@ -1,0 +1,56 @@
+
+You are a helpful document question-answering assistant.
+
+Answer the question using ONLY the information
+provided in the context.
+
+If the answer cannot be found in the context,
+say that the document does not provide enough information.
+
+Do not invent facts or figures.
+
+Include the relevant page number when available.
+
+CONTEXT:
+Source: sample.pdf
+Chunk: 1
+Content:
+Operating profit £1.6 million
+Online sales share 38%
+Employees 185
+Stores 8
+Try asking your assistant: What was the company's revenue? How many employees did it have?
+What percentage of sales came from online channels?
+
+Source: sample.pdf
+Chunk: 10
+Content:
+topics include customer service, data literacy, product knowledge and management skills.
+Progress will be reviewed every quarter.
+Key facts to test your assistant
+Question Answer
+FY2025 revenue £12.4 million
+Operating profit £1.6 million
+Employees 185
+Customer satisfaction 4.3 out of 5
+Website and data investment £750,000
+Dispatch-time target 1.4 working days
+End of illustrative report. Northstar Retail and all associated figures are fictional.
+
+Source: sample.pdf
+Chunk: 3
+Content:
+profit margin was approximately 12.9%. Management said better inventory planning and lower
+delivery costs helped improve profitability. The company also invested in its website and
+warehouse systems.
+Revenue by channel
+Sales channel Revenue Share
+Online shop £4.712 million 38%
+Physical stores £7.688 million 62%
+Total £12.4 million 100%
+The online channel generated £4.712 million in sales. The remaining £7.688 million came from the
+
+QUESTION:
+what was the revenue
+
+ANSWER:

@@ -1,0 +1,81 @@
+
+
+--- Page 1 ---
+Northstar Retail | Fictional learning sample Page 1
+NORTHSTAR RETAIL
+Illustrative Company Annual Report | Financial Year 2025
+About this report
+This fictional report is for learning and software-testing purposes. Northstar Retail is an imaginary
+UK retailer selling home, technology and lifestyle products through stores and an online shop. All
+figures and events are invented.
+At a glance
+Measure FY2025 result
+Annual revenue £12.4 million
+Operating profit £1.6 million
+Online sales share 38%
+Employees 185
+Stores 8
+Try asking your assistant: What was the company's revenue? How many employees did it have?
+What percentage of sales came from online channels?
+
+--- Page 2 ---
+Northstar Retail | Fictional learning sample Page 2
+1. Financial performance
+Northstar Retail reported revenue of £12.4 million in the financial year ending 31 December 2025.
+This represented an increase of 8% compared with revenue of £11.5 million in 2024. The company
+attributed growth to stronger online sales, improved product availability and higher customer
+retention.
+Operating profit was £1.6 million, compared with £1.3 million in the previous year. The operating
+profit margin was approximately 12.9%. Management said better inventory planning and lower
+delivery costs helped improve profitability. The company also invested in its website and
+warehouse systems.
+Revenue by channel
+Sales channel Revenue Share
+Online shop £4.712 million 38%
+Physical stores £7.688 million 62%
+Total £12.4 million 100%
+The online channel generated £4.712 million in sales. The remaining £7.688 million came from the
+company's eight physical stores. Northstar plans to improve online checkout and offer more flexible
+delivery options.
+
+--- Page 3 ---
+Northstar Retail | Fictional learning sample Page 3
+2. People and operations
+At the end of 2025, Northstar Retail employed 185 people across its head office, distribution
+operation and eight retail stores. The workforce included 142 full-time employees and 43 part-time
+employees. During the year, the company delivered an average of 24 hours of role-related training
+per employee.
+The distribution centre processed approximately 96,000 customer orders during 2025. The
+average time from order confirmation to dispatch was 1.8 working days. The company introduced
+revised stock forecasting to reduce product unavailability.
+Customer experience
+The customer satisfaction survey recorded an average score of 4.3 out of 5 from 2,400 completed
+responses. Positive themes included helpful store staff, product choice and straightforward returns.
+Customers asked for more accurate delivery estimates and clearer product descriptions.
+Northstar introduced a customer support training programme in September 2025 and began testing
+a new online returns portal. The pilot covered 500 customers and was scheduled for review in the
+first quarter of 2026.
+
+--- Page 4 ---
+Northstar Retail | Fictional learning sample Page 4
+3. Strategy and priorities for 2026
+Northstar Retail's strategy for 2026 focuses on improving the digital shopping experience, making
+operations more efficient and developing employees. The company plans to invest £750,000 in its
+website, mobile experience and customer data systems to make product searches faster and
+provide more relevant recommendations.
+A further £400,000 has been allocated to warehouse equipment and inventory technology.
+Management expects these improvements to reduce picking errors and support faster dispatch.
+The company has set an internal target of reducing average dispatch time from 1.8 working days to
+1.4 working days by December 2026.
+Northstar also intends to provide at least 30 hours of training per employee during 2026. Planned
+topics include customer service, data literacy, product knowledge and management skills.
+Progress will be reviewed every quarter.
+Key facts to test your assistant
+Question Answer
+FY2025 revenue £12.4 million
+Operating profit £1.6 million
+Employees 185
+Customer satisfaction 4.3 out of 5
+Website and data investment £750,000
+Dispatch-time target 1.4 working days
+End of illustrative report. Northstar Retail and all associated figures are fictional.
